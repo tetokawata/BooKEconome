@@ -17,7 +17,7 @@ mean(apartment$number)
 ````r
 data("apartment", package = "data4kawata")
 
-lm(price ~ tenure + reform. apartment)
+lm(price ~ tenure + reform, apartment)
 ````
 3. 3 (どちらも問題)
 
@@ -206,7 +206,7 @@ $$
 data("apartment", package = "data4kawata")
 
 estimatr::lm_robust(
-  tenure ~ reform.
+  tenure ~ reform,
   apartment)
 ````
 
@@ -222,7 +222,7 @@ estimatr::lm_robust(
 data("apartment", package = "data4kawata")
 
 estimatr::lm_robust(
-  price ~ tenure + number + I(number^2).
+  price ~ tenure + number + I(number^2),
   apartment)
 ````
 

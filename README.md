@@ -3,17 +3,23 @@
 「川田恵介 計量経済学Basics(ライブラリ経済学Basics & Frontier 11, 新世社) 」のサポートページです。
 同書の詳細は以下の出版社の公式ページを参照ください
 
-- https://saiensu.co.jp/search/?isbn=978-4-88384-445-6&y=2026
+- [新世社のサイト](https://saiensu.co.jp/search/?isbn=978-4-88384-445-6&y=2026)
 
 本ページでは、以下の内容を提供します
 
 - Rによる実習について, 環境設定のサポート
 
-- 教科書中のRでの実習について, exampleとなるコード (example_code folder)
+- 教科書中のRでの実習についての, example code
 
-- 練習問題の想定回答 (answer folder)
+    - [example codeフォルダへのリンク](https://github.com/tetokawata/BooKEconome/tree/main/example_code)
 
-- 現時点で判明/指摘された正誤表 (errata folder)
+- 練習問題の想定回答 
+
+    - [想定回答へのリンク](https://github.com/tetokawata/BooKEconome/blob/main/answer.md)
+
+- 現時点で判明/指摘いただいた間違いについての正誤表
+
+    - [正誤表へのリンク](https://github.com/tetokawata/BooKEconome/blob/main/errata.md)
 
 
 # Rの設定
@@ -136,8 +142,8 @@ remotes::install_github("tetokawata/data4kawata")
 
 4. 他の実習については、追加のpackageが必要です。以下のファイルを参考に、適宜インストールしてみてください。
 
-- [packages.md](https://github.com/tetokawata/BooKEconome/blob/main/packages.md)
+- [追加packageインストールへのリンク](https://github.com/tetokawata/BooKEconome/blob/main/packages.md)
 
 本書内での実習用コード例は, 以下のフォルダ内のコードを参照してください (章別にスクリプトファイルを分けています)
 
-- [example_code](https://github.com/tetokawata/BooKEconome/tree/main/example_code)
+- [example codeフォルダへのリンク](https://github.com/tetokawata/BooKEconome/tree/main/example_code)
